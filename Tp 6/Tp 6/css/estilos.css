@@ -1,0 +1,61 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  font-family: Arial, sans-serif;
+  padding: 40px 20px;
+}
+
+.container {
+  display: flex;
+  gap: 28px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #c8c8c8;
+  border-radius: 16px;
+  padding: 24px 20px 28px;
+  width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-name {
+  font-size: 1.5rem;
+  font-weight: 900;
+  text-align: center;
+  color: #111;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.photos {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.photos img {
+  width: 148px;
+  height: 170px;
+  object-fit: cover;
+  background: #fff;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  text-align: left;
+  color: #111;
+}
